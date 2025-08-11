@@ -1,0 +1,40 @@
+2025-08-11 14:56:16 | INFO | data_loader:load_data:34 | Loading data from: C:\Users\neilp\Desktop\Julia\accenture_multiagent_v3\accenture_multiagent_v3\sales.csv
+2025-08-11 14:56:16 | INFO | data_loader:_preprocess_data:86 | Data preprocessing completed
+2025-08-11 14:56:16 | INFO | data_loader:load_data:42 | Data loaded successfully. Shape: (203635, 16)
+2025-08-11 14:56:18 | ERROR | agents.analyst_agent:_setup_agent:47 | Error initializing PandasAI Agent: module 'pandasai.config' has no attribute 'set'
+2025-08-11 14:56:19 | INFO | orchestrator:__init__:34 | DataAnalysisOrchestrator initialized successfully
+2025-08-11 14:56:38 | INFO | utils:load_env_vars:63 | Environment variables loaded successfully
+2025-08-11 14:56:38 | INFO | orchestrator:process_question:69 | Processing question: Qual foi o produto mais vendido?
+2025-08-11 14:56:38 | INFO | orchestrator:process_question:116 | PandasAI failed, trying fallback analysis
+2025-08-11 14:56:38 | INFO | utils:safe_execute_code:171 | Code executed successfully in 0.019s
+2025-08-11 14:56:43 | INFO | agents.language_agent:generate_response:92 | Response generated successfully. Tokens used: 777
+2025-08-11 14:56:43 | INFO | orchestrator:process_question:166 | Question processed in 5.667s
+2025-08-11 14:57:06 | INFO | utils:load_env_vars:63 | Environment variables loaded successfully
+2025-08-11 14:57:06 | INFO | orchestrator:process_question:69 | Processing question: Qual foi o local com o maior numero de vendas?
+2025-08-11 14:57:06 | INFO | orchestrator:process_question:116 | PandasAI failed, trying fallback analysis
+2025-08-11 14:57:06 | INFO | utils:safe_execute_code:171 | Code executed successfully in 0.018s
+2025-08-11 14:57:11 | INFO | agents.language_agent:generate_response:92 | Response generated successfully. Tokens used: 785
+2025-08-11 14:57:11 | INFO | orchestrator:process_question:166 | Question processed in 5.443s
+2025-08-11 15:30:47 | INFO | utils:load_env_vars:63 | Environment variables loaded successfully
+2025-08-11 15:31:03 | INFO | data_loader:load_data:34 | Loading data from: C:\Users\neilp\Desktop\Julia\accenture_multiagent_v3\accenture_case\sales.csv
+2025-08-11 15:31:03 | INFO | data_loader:_preprocess_data:86 | Data preprocessing completed
+2025-08-11 15:31:03 | INFO | data_loader:load_data:42 | Data loaded successfully. Shape: (203635, 16)
+2025-08-11 15:31:04 | ERROR | agents.analyst_agent:_setup_agent:47 | Error initializing PandasAI Agent: module 'pandasai.config' has no attribute 'set'
+2025-08-11 15:31:05 | INFO | orchestrator:__init__:34 | DataAnalysisOrchestrator initialized successfully
+2025-08-11 15:31:23 | INFO | utils:load_env_vars:63 | Environment variables loaded successfully
+2025-08-11 15:31:23 | INFO | orchestrator:process_question:69 | Processing question: Qual foi o produto mais vendido?
+2025-08-11 15:31:23 | INFO | orchestrator:process_question:116 | PandasAI failed, trying fallback analysis
+2025-08-11 15:31:23 | INFO | utils:safe_execute_code:171 | Code executed successfully in 0.018s
+2025-08-11 15:31:26 | INFO | agents.language_agent:generate_response:92 | Response generated successfully. Tokens used: 738
+2025-08-11 15:31:26 | INFO | orchestrator:process_question:166 | Question processed in 3.143s
+2025-08-11 15:40:12 | INFO | data_loader:load_data:34 | Loading data from: C:\Users\neilp\Desktop\Julia\accenture_multiagent_v3\accenture_case\sales.csv
+2025-08-11 15:40:13 | INFO | data_loader:_preprocess_data:86 | Data preprocessing completed
+2025-08-11 15:40:13 | INFO | data_loader:load_data:42 | Data loaded successfully. Shape: (203635, 16)
+2025-08-11 15:40:14 | ERROR | agents.analyst_agent:_setup_agent:47 | Error initializing PandasAI Agent: module 'pandasai.config' has no attribute 'set'
+2025-08-11 15:40:15 | INFO | orchestrator:__init__:34 | DataAnalysisOrchestrator initialized successfully
+2025-08-11 15:40:27 | INFO | utils:load_env_vars:63 | Environment variables loaded successfully
+2025-08-11 15:40:27 | INFO | orchestrator:process_question:69 | Processing question: Qual foi o produto mais vendido?
+2025-08-11 15:40:27 | INFO | orchestrator:process_question:116 | PandasAI failed, trying fallback analysis
+2025-08-11 15:40:27 | INFO | utils:safe_execute_code:171 | Code executed successfully in 0.021s
+2025-08-11 15:40:30 | INFO | agents.language_agent:generate_response:92 | Response generated successfully. Tokens used: 758
+2025-08-11 15:40:30 | INFO | orchestrator:process_question:166 | Question processed in 3.132s

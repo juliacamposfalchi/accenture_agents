@@ -1,0 +1,13 @@
+2025-08-09 11:04:35 | INFO | data_loader:load_data:34 | Loading data from: C:\Users\gabri\OneDrive\Desktop\Processo Accenture\Julia\accenture_multiagent_v3\accenture_multiagent_v3\sales.csv
+2025-08-09 11:04:35 | INFO | data_loader:_preprocess_data:86 | Data preprocessing completed
+2025-08-09 11:04:35 | INFO | data_loader:load_data:42 | Data loaded successfully. Shape: (203635, 16)
+2025-08-09 11:04:35 | ERROR | agents.analyst_agent:_setup_agent:47 | Error initializing PandasAI Agent: module 'pandasai.config' has no attribute 'set'
+2025-08-09 11:04:35 | INFO | orchestrator:__init__:34 | DataAnalysisOrchestrator initialized successfully
+2025-08-09 11:05:17 | INFO | utils:load_env_vars:63 | Environment variables loaded successfully
+2025-08-09 11:05:17 | INFO | utils:load_env_vars:63 | Environment variables loaded successfully
+2025-08-09 11:05:24 | INFO | utils:load_env_vars:63 | Environment variables loaded successfully
+2025-08-09 11:05:24 | INFO | orchestrator:process_question:69 | Processing question: Qual produto foi mais vendido?
+2025-08-09 11:05:24 | INFO | orchestrator:process_question:116 | PandasAI failed, trying fallback analysis
+2025-08-09 11:05:24 | INFO | utils:safe_execute_code:171 | Code executed successfully in 0.008s
+2025-08-09 11:05:27 | INFO | agents.language_agent:generate_response:92 | Response generated successfully. Tokens used: 881
+2025-08-09 11:05:27 | INFO | orchestrator:process_question:166 | Question processed in 3.744s
